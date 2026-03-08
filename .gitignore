@@ -1,0 +1,22 @@
+# Environment — never commit secrets
+.env
+.env.local
+.env.*.local
+environments/**/.env
+*.env
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
